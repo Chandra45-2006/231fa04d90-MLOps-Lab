@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Keep frozen model artefacts, exclude everything else joblib
+*.joblib
+!models/final_model.joblib
+!models/preprocessing_pipeline.joblib
+!data/feature_store/preprocessing_pipeline.joblib
+
+# MLflow: exclude the SQLite DB (too large) but keep mlruns folder structure
+mlruns/mlflow.db
+
+# Prefect local storage
+.prefect/
+
+# Test cache
+.pytest_cache/
+
+# Misc
+*.log
+.DS_Store
+predictions_*.csv
+bad_out.csv
+invalid_test_input.csv
+/dist/
+/build/

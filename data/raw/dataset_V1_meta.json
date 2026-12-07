@@ -1,0 +1,74 @@
+{
+  "version": "V1",
+  "n_records": 800,
+  "columns": [
+    "record_id",
+    "building_occupancy",
+    "laboratory_utilization",
+    "ambient_temperature",
+    "ac_utilization",
+    "server_load",
+    "expected_solar_output",
+    "battery_discharge_plan",
+    "working_day",
+    "peak_net_demand_kw"
+  ],
+  "sha256": "7a9d2f7f2eb358fa4b56bc25d78ecfdc5efb9bc87357aa7915145d06957ca7ed",
+  "csv_path": "C:\\Users\\malle\\OneDrive\\Desktop\\MLOPS\\microgrid_mlops\\data\\raw\\dataset_V1.csv",
+  "stats": {
+    "building_occupancy": {
+      "mean": 54.49375,
+      "std": 26.132472013845973,
+      "min": 10.0,
+      "max": 100.0
+    },
+    "laboratory_utilization": {
+      "mean": 50.535,
+      "std": 29.081109223034332,
+      "min": 0.0,
+      "max": 100.0
+    },
+    "ambient_temperature": {
+      "mean": 31.83057601697345,
+      "std": 8.18287048538929,
+      "min": 18.015907619250445,
+      "max": 45.993429433601634
+    },
+    "ac_utilization": {
+      "mean": 50.2725,
+      "std": 28.92289596736336,
+      "min": 0.0,
+      "max": 100.0
+    },
+    "server_load": {
+      "mean": 59.485,
+      "std": 23.07385486807723,
+      "min": 20.0,
+      "max": 100.0
+    },
+    "expected_solar_output": {
+      "mean": 97.62441780129622,
+      "std": 57.30887041558517,
+      "min": 0.18522134628098375,
+      "max": 199.65119024305918
+    },
+    "battery_discharge_plan": {
+      "mean": 48.10127085762487,
+      "std": 28.041210685832972,
+      "min": 0.031441964408696066,
+      "max": 99.97148510628928
+    },
+    "working_day": {
+      "mean": 0.54375,
+      "std": 0.49839385333418945,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "peak_net_demand_kw": {
+      "mean": 270.32964712499995,
+      "std": 86.01451901724515,
+      "min": 40.4245,
+      "max": 515.6381
+    }
+  }
+}

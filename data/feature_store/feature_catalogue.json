@@ -1,0 +1,98 @@
+{
+  "raw_features": [
+    "building_occupancy",
+    "laboratory_utilization",
+    "ambient_temperature",
+    "ac_utilization",
+    "server_load",
+    "expected_solar_output",
+    "battery_discharge_plan",
+    "working_day"
+  ],
+  "engineered_features": [
+    "building_occupancy",
+    "laboratory_utilization",
+    "ambient_temperature",
+    "ac_utilization",
+    "server_load",
+    "expected_solar_output",
+    "battery_discharge_plan",
+    "working_day",
+    "thermal_ac_load",
+    "net_generation",
+    "occupancy_lab_load",
+    "high_demand_flag",
+    "server_solar_ratio"
+  ],
+  "feature_sets": {
+    "raw_only": [
+      "building_occupancy",
+      "laboratory_utilization",
+      "ambient_temperature",
+      "ac_utilization",
+      "server_load",
+      "expected_solar_output",
+      "battery_discharge_plan",
+      "working_day"
+    ],
+    "with_interactions": [
+      "building_occupancy",
+      "laboratory_utilization",
+      "ambient_temperature",
+      "ac_utilization",
+      "server_load",
+      "expected_solar_output",
+      "battery_discharge_plan",
+      "working_day",
+      "thermal_ac_load",
+      "occupancy_lab_load"
+    ],
+    "full_engineered": [
+      "building_occupancy",
+      "laboratory_utilization",
+      "ambient_temperature",
+      "ac_utilization",
+      "server_load",
+      "expected_solar_output",
+      "battery_discharge_plan",
+      "working_day",
+      "thermal_ac_load",
+      "net_generation",
+      "occupancy_lab_load",
+      "high_demand_flag",
+      "server_solar_ratio"
+    ],
+    "no_binary": [
+      "building_occupancy",
+      "laboratory_utilization",
+      "ambient_temperature",
+      "ac_utilization",
+      "server_load",
+      "expected_solar_output",
+      "battery_discharge_plan",
+      "working_day",
+      "thermal_ac_load",
+      "net_generation",
+      "occupancy_lab_load",
+      "server_solar_ratio"
+    ]
+  },
+  "scaled_features": [
+    "building_occupancy",
+    "laboratory_utilization",
+    "ambient_temperature",
+    "ac_utilization",
+    "server_load",
+    "expected_solar_output",
+    "battery_discharge_plan",
+    "working_day",
+    "thermal_ac_load",
+    "net_generation",
+    "occupancy_lab_load",
+    "high_demand_flag",
+    "server_solar_ratio"
+  ],
+  "metadata": {
+    "fitted_on": "pooled_V1_V2_train"
+  }
+}

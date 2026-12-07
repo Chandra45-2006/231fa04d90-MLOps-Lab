@@ -1,0 +1,24 @@
+{
+  "model_name": "Ridge_tuned",
+  "val_metrics": {
+    "rmse": 17.0498,
+    "mae": 13.5915,
+    "r2": 0.96
+  },
+  "feature_set": [
+    "building_occupancy",
+    "laboratory_utilization",
+    "ambient_temperature",
+    "ac_utilization",
+    "server_load",
+    "expected_solar_output",
+    "battery_discharge_plan",
+    "working_day",
+    "thermal_ac_load",
+    "net_generation",
+    "occupancy_lab_load",
+    "high_demand_flag",
+    "server_solar_ratio"
+  ],
+  "target": "peak_net_demand_kw"
+}

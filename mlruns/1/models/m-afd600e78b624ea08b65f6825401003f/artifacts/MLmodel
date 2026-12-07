@@ -1,0 +1,39 @@
+artifact_path: file:///C:/Users/malle/OneDrive/Desktop/MLOPS/microgrid_mlops/mlruns/1/models/m-afd600e78b624ea08b65f6825401003f/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.10.0
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.7.2
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+    - sklearn.tree._classes.DecisionTreeRegressor
+    - sklearn.ensemble._forest.RandomForestRegressor
+    - sklearn.ensemble._gb.GradientBoostingRegressor
+    - sklearn.linear_model._ridge.Ridge
+    - sklearn.preprocessing._data.StandardScaler
+    - sklearn.pipeline.Pipeline
+    - numpy.ndarray
+    - numpy.dtype
+    - builtins.float
+    - builtins.int
+    - builtins.str
+    - builtins.bool
+    - builtins.NoneType
+    - xgboost.core.Booster
+    - xgboost.sklearn.XGBRegressor
+mlflow_version: 3.18.0
+model_id: m-afd600e78b624ea08b65f6825401003f
+model_size_bytes: 8599196
+model_uuid: m-afd600e78b624ea08b65f6825401003f
+prompts: null
+run_id: 425878f58b1c40a3a3bd1827eadedb48
+utc_time_created: '2026-12-07 09:23:59.370990'
